@@ -12,3 +12,4 @@ FOREVER is a personal project created to improve my HTML, CSS, and JavaScript sk
 
 
 Day 1 – Random Moving Square 
+Day 2 – CSS Animation & JavaScript Random Colors 
