@@ -1,0 +1,34 @@
+* {
+    background-color: black;
+  }
+  
+  .btn {
+    background-color: rgb(106, 96, 96);
+    color: white;
+    height: 50px;
+    width: 50px;
+    cursor: pointer;
+  }
+  .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .sqr {
+    background-color: rgb(147, 138, 138);
+    height: 200px;
+    width: 200px;
+    cursor: pointer;
+    position: absolute;
+    animation: donme 1.5s linear infinite;
+  }
+  @keyframes donme {
+    from {
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+  }
